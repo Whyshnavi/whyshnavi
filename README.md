@@ -59,27 +59,7 @@ An AI-powered travel planning application designed to generate personalized trav
 
 `Python` `LangChain` `LangGraph` `LangSmith` `Groq` `PostgreSQL`
 
-🔗 [Add TripMate AI Repository Link]
-
----
-
-### 🌍 3. Predictive Air Quality Monitoring System with Adaptive Sampling and 4G LTE
-
-An IoT-based air quality monitoring and prediction system that integrates environmental sensors, machine learning, and 4G LTE connectivity to monitor and predict air quality conditions.
-
-**Key Features**
-- ESP32-based environmental monitoring.
-- PM2.5, PM10, CO, LPG, temperature, and humidity sensing.
-- Attention-based LSTM prediction model.
-- Adaptive sampling mechanism.
-- 4G LTE communication for remote data transmission.
-- Reported model evaluation R² score of 0.935.
-
-**Tech Stack**
-
-`Python` `Deep Learning` `Attention-LSTM` `ESP32` `IoT` `4G LTE`
-
-🔗 [Add Air Quality Project Repository Link]
+🔗 (https://github.com/Whyshnavi/TripMate-AI---Multi-Agent-Travel-planner-with-LangGraph.git)
 
 ---
 
